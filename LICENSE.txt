@@ -1,0 +1,10 @@
+Tradução PT-BR de fã de Refind Self: The Personality Test Game
+
+- A tradução pode ser usada e compartilhada gratuitamente, sem fins
+  lucrativos. Venda e monetização são proibidas.
+- O código-fonte do instalador (pasta fonte/ dentro do zip da release) é
+  distribuído sob a licença MIT.
+- O jogo, seus textos, nomes e artes pertencem aos seus donos (Lizardry /
+  PLAYISM). Esta tradução é obra derivada de fã, sem ligação oficial, e não
+  distribui nenhum arquivo do jogo.
+- Detentor de direitos que queira a remoção: abra uma issue no repositório.
